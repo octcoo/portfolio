@@ -67,7 +67,7 @@ export type Project = {
   pdf: string;
   problem: string;
   solution: string;
-  impact: string;
+  impact?: string;   
   tools: string[];
 };
 
