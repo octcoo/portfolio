@@ -14,11 +14,11 @@ const SITE_URL = "https://yourname.design";
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Jordan Avery — Product Designer",
-    template: "%s — Jordan Avery",
+    default: "Oktavia Isnania — Product Designer",
+    template: "%s — Oktavia Isnania",
   },
   description:
-    "Jordan Avery is a product designer crafting digital products people actually enjoy using. Specializing in design systems, UX research, and end-to-end product design.",
+    "Oktavia Isnania is a product designer crafting digital products people actually enjoy using. Specializing in design systems, UX research, and end-to-end product design.",
   keywords: [
     "product designer",
     "UX designer",
@@ -26,18 +26,18 @@ export const metadata: Metadata = {
     "design systems",
     "portfolio",
   ],
-  authors: [{ name: "Jordan Avery" }],
+  authors: [{ name: "Oktavia Isnania" }],
   openGraph: {
-    title: "Jordan Avery — Product Designer",
+    title: "Oktavia Isnania — Product Designer",
     description:
       "Designing digital products people actually enjoy using.",
     url: SITE_URL,
-    siteName: "Jordan Avery",
+    siteName: "Oktavia Isnania",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jordan Avery — Product Designer",
+    title: "Oktavia Isnania — Product Designer",
     description:
       "Designing digital products people actually enjoy using.",
   },
